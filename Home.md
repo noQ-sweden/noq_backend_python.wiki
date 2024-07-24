@@ -69,7 +69,7 @@ Then retry running the migration commands.
 # GitHub Workflow
 In our organization, we use GitHub workflows to automate the testing, building, and deployment of our projects. These workflows are defined using YAML files located in the .github/workflows directory of each repository.
 
-###Workflow Files
+### Workflow Files
 Each workflow file in the .github/workflows directory defines a specific pipeline. Here are the main components of our workflow file with explanations:
 
   * Triggers: Specify the events that trigger the workflow, such as push, pull_request or manually with workflow_dispatch.
@@ -77,7 +77,7 @@ Each workflow file in the .github/workflows directory defines a specific pipelin
   * Steps: Individual tasks within a job. These can include actions like checking out the repository, setting up Node.js, installing dependencies, 
     running tests, and deploying the application.
 
-###Pipelines
+### Pipelines
 
  * codeql.yml: CodeQL performs static analysis of your code, meaning it inspects the code without executing it. This allows it to identify potential 
    vulnerabilities, bugs, and code smells early in the development process. CodeQL can detect a wide range of security issues, including SQL injection, 
